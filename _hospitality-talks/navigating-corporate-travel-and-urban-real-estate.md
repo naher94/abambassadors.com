@@ -69,6 +69,6 @@ description: >-
   • The importance of building direct relationships with customers.
 
   • Investing in cybersecurity is essential for modern hospitality.
-video: https://youtu.be/enLOOxSkXBE
+video: https://youtu.be/VHAxA2WAjDE?si=OV0BvnQcqkTDCTfh
 date: 2026-12-30
 ---
